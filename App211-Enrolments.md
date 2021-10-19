@@ -1,6 +1,6 @@
 Welcome to the bluej-apps21-miguelAg0st1nh0 wiki!
 
-### ## # Description
+Description
 
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
 See BSc Awards
