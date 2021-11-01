@@ -44,8 +44,8 @@ Advanced Requirements
     Print out an enrolment list for a course.
 
 Design
+![](file:///C:/Users/migue/Desktop/designApp.png)
 
-To be replaced by the student
 
 Class Diagram
 Testing Stage 1
