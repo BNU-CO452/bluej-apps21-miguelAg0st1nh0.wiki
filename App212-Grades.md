@@ -81,9 +81,7 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code. The results recorded in the terminal window and saved as a text file. The text file should be stored in the repository, and a link to that file added here.
 
 To be added by the student
-
-Link to the Terminal Window Tests Stage 1
-Link to the Terminal Window Tests Stage 2
+![](C:\Users\migue\Desktop\School\Year 1\Semester 1\Programming Concepts\GitHub\bluej-apps21-miguelAg0st1nh0\app212-grades\tests)
 Real Marking System
 
 BNU-CMS
@@ -93,8 +91,9 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 To be Added by the student
 
-    Feature/Improvement/Limitation
-    Feature/Improvement/Limitation
-    Feature/Improvement/Limitation
-    Feature/Improvement/Limitation
-    Feature/Improvement/Limitation
+    There is no user interface.
+    Four modules limitation.
+    What if you need to change any module or mark after being they have been setted?
+    Questioning the number of modules and allow to change modules and marks after being setted.
+   
+
