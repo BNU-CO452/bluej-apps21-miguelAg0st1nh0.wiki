@@ -81,7 +81,7 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code. The results recorded in the terminal window and saved as a text file. The text file should be stored in the repository, and a link to that file added here.
 
 To be added by the student
-![](C:\Users\migue\Desktop\School\Year 1\Semester 1\Programming Concepts\GitHub\bluej-apps21-miguelAg0st1nh0\app212-grades\tests)
+![](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/master/app212-grades/tests/Untitled.png)
 Real Marking System
 
 BNU-CMS
