@@ -44,7 +44,7 @@ Advanced Requirements
     Print out an enrolment list for a course.
 
 Design
-![](file:///C:/Users/migue/Desktop/designApp.png)
+![](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/master/app212-grades/tests/designApp.png)
 
 
 Class Diagram
