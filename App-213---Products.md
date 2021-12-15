@@ -76,8 +76,6 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 To be Added by the student
 
-Feature/Improvement/Limitation
-Feature/Improvement/Limitation
-Feature/Improvement/Limitation
-Feature/Improvement/Limitation
-Feature/Improvement/Limitation
+Automatically buys more units to add it to the stock if stock falls bellow a certain quantity.
+A limitation is the lack of user interface
+Another limitation is the non existence or link to a database
