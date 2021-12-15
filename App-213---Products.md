@@ -46,7 +46,7 @@ Add the two products to the stock list
 Print the details of the stock list
 to be replaced by the student Product Tests
 
-[](file:///C:/Users/migue/Desktop/Untitled3.png)
+file:///C:/Users/migue/Desktop/Testing%20Stage%201
 
 Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
