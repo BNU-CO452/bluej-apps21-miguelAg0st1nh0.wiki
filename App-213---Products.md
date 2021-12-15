@@ -45,8 +45,8 @@ Create another new product
 Add the two products to the stock list
 Print the details of the stock list
 to be replaced by the student Product Tests
-![]("C:\Users\migue\Desktop\BlueJ-Apps-master\app213-products\tests\Untitled3.png")
-"C:\Users\migue\Desktop\BlueJ-Apps-master\app213-products\tests\Untitled4.png"
+
+
 
 Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
@@ -62,7 +62,7 @@ List all products that start with a phrase (e.g. "Samsung")
 List all products whose stock levels are below a set level
 To be added by the student
 
-A Link to the Terminal Window Printout of Tests Stage 1
+
 A Link to the Terminal Window Printout of Tests Stage 2
 
 Evaluation
