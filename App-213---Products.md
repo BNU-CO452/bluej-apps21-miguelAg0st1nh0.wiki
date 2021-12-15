@@ -45,7 +45,7 @@ Create another new product
 Add the two products to the stock list
 Print the details of the stock list
 to be replaced by the student Product Tests
-
+![]("C:\Users\migue\Desktop\BlueJ-Apps-master\app213-products\tests\Untitled3.png")
 "C:\Users\migue\Desktop\BlueJ-Apps-master\app213-products\tests\Untitled4.png"
 
 Stage 2: Testing StockDemo
