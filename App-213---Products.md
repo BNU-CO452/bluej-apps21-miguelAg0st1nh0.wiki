@@ -46,7 +46,7 @@ Add the two products to the stock list
 Print the details of the stock list
 to be replaced by the student Product Tests
 
-file:///C:/Users/migue/Desktop/Testing%20Stage%201
+"C:\Users\migue\Desktop\BlueJ-Apps-master\app213-products\tests\Untitled4.png"
 
 Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
