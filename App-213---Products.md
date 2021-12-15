@@ -46,7 +46,7 @@ Add the two products to the stock list
 Print the details of the stock list
 to be replaced by the student Product Tests
 
-
+![](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/master/app213-products/tests/Untitled3.png)
 
 Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
