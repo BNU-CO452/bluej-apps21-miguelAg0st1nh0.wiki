@@ -64,7 +64,8 @@ List all products whose stock levels are below a set level
 ![](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/master/app213-products/tests/Untitled4.png)
 
 A Link to the Terminal Window Printout of Tests Stage 1
-[file:///C:/Users/migue/Desktop/Testing%20Stage%201](app213-products/tests/TestStage2)
+
+[https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/ea2588f005e38b044276ccd296d4bc4b8d189acb/app213-products/tests/TestStage2](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/ea2588f005e38b044276ccd296d4bc4b8d189acb/app213-products/tests/TestStage2)
 A Link to the Terminal Window Printout of Tests Stage 2
 
 
