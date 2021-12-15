@@ -60,7 +60,8 @@ Selling different quantities (1-10) of 10 products
 Remove a product
 List all products that start with a phrase (e.g. "Samsung")
 List all products whose stock levels are below a set level
-To be added by the student
+
+![](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/master/app213-products/tests/Untitled4.png)
 
 
 A Link to the Terminal Window Printout of Tests Stage 2
