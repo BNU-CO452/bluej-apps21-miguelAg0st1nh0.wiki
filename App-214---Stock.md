@@ -69,8 +69,9 @@ Black Box Testing (10 marks)
 The student must complete the following black box tests. The actual product name and id can be changed
 
 Tests 1 - 6
-
+[https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/2658cdb0ec92fb6f0143395bba40545a0b2b838a/app214-stockIntelliJ/tests/Tests%201%20to%206.txt](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/2658cdb0ec92fb6f0143395bba40545a0b2b838a/app214-stockIntelliJ/tests/Tests%201%20to%206.txt)
 Test 7 - 11
+[https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/2658cdb0ec92fb6f0143395bba40545a0b2b838a/app214-stockIntelliJ/tests/Tests%207%20to%2011.txt](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/2658cdb0ec92fb6f0143395bba40545a0b2b838a/app214-stockIntelliJ/tests/Tests%207%20to%2011.txt)
 
 
 Evaluation (10 Marks)
