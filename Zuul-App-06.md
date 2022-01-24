@@ -1,59 +1,4 @@
 
-App21 06 Zuul
-Derek Peacock edited this page on 13 Dec 2021 · 22 revisions
-Pages 49
-CO452 Module Index
-
-Module Scheme
-Late Catchup
-2021 Apps Requirements
-
-App21-01-Enrolments
-App21-02-Grades
-App21-03-Products
-App21-04-Stock
-App21-05-Songs
-App21-06-Zuul
-Videos/Online
-
-Pre-lesson Videos
-Recorded Lessons
-Online Sessions
-Resources
-
-Git and GitHub
-IntelliJ Idea
-Visual Paradigm
-Example Home Page
-BSc Awards
-BlueJ Extensions
-BlueJ Issues
-Java SDK
-Java IDEs
-Coding Principals
-MTA Exams
-Module Marking
-
-Plagiarism
-Agile Marking
-Testing Marking
-Quality Marking
-Surveys 2020
-
-Survey Results
-Survey Evaluation
-2020-2021 Apps
-
-App01: Lab Class
-App02: Ticket Machine
-App03: Student Grades
-App04: Product Stock
-App05: Product Stock App
-App06: Zuul Game
-App20-02 Tickets
-Clone this wiki locally
-App21-06: Zuul Game - Console Application
-
 IntelliJ Ultimate IDEA IJ-App06-Zuul Project
 Description (10 Marks)
 
@@ -83,7 +28,7 @@ The game prototype must include the following new features:-
 
 Students can work in teams of 2 for this application.
 Zuul Locations (10 Marks)
-
+![https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Map.jpg](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Map.jpg)
 The student should replace this simple diagram to show how all the locations in the new game connect Zuul Starting Locations
 Software Design (20 Marks)
 UML Use Case Diagram (20 Marks for 10 use cases)
@@ -93,6 +38,7 @@ This can be reversed engineered or created from scratch before coding is complet
 
 Use Case Diagram
 UML Class Diagram (20 marks for 10 classes)
+![https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/UML.jpg](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/UML.jpg)
 
 The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods
 
@@ -102,14 +48,9 @@ Basic Design
 
 *The student should include a more detailed Class Diagram *
 Black Box Testing (20 marks for 20 Black Box Tests)
-
-Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total
-Test No 	Proposed Test 	Data Entered 	Expected Result 	Actual Result 	Comments
-01 	go north> 	"Go South" from valley 	Enter Slit 		
-02 	West from Valley 	"Go West" from valley 	No exit message 		
-03 	Wrong Direction 	"Go Home" from valley 	Go where? message 		
+ 		
 Game Walkthroughs (Testing 40% of total)
-
+[https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png)
 To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live. These walkthroughs should include
 
     Going into each of the rooms
@@ -123,7 +64,14 @@ To test the game the student must produce one example walkthrough of playing the
 Example Game
 Programming Issues (20 marks for 10 issues)
 
+* User can use the "use" command everytime in the game, even tho it does not change stats;
+* Some commands can be called over and over again.
+* Sometimes java throws nullpointer exception
+    
+
 Each member of the team must have posted at least 5 issues and a total of 10 issues
 Application Evaluation (10 Marks for 5 improvements)
 
 An evaluation with list of at least 5 ways the game can be improved or extended.
+* By having a native update function that runs every frame.
+* Controlling the randomness of all the functions that are related to use them, to make the game more fair and natural.
