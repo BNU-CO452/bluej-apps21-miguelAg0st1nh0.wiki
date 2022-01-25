@@ -51,7 +51,7 @@ Black Box Testing (20 marks for 20 Black Box Tests)
  		
 Game Walkthroughs (Testing 40% of total)
 
-[https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png)
+![https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png](https://github.com/BNU-CO452/bluej-apps21-miguelAg0st1nh0/blob/f473dff9b37b0d89f9234648b5f7fa78809e8d27/IJ-App06-Zuul_02/src/Design%20Scheme/Walkthrough.png)
 
 To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live. These walkthroughs should include
 
